@@ -15,6 +15,7 @@ import { coursesForTechnology, topics, visibleTechnologies } from "@/lib/catalog
 import { Faq, SectionHeading, interestOptions } from "@/components/blocks";
 import { EnquiryForm } from "@/components/EnquiryForm";
 import { SolutionsTabs } from "@/components/SolutionsTabs";
+import { publicImage, withServiceImages } from "@/lib/images";
 
 // Homepage section order: hero + lead form → solutions tabs → testimonial → partners →
 // clients → catalog → live online & labs → why us → awards → locations → FAQ → CTA.
@@ -42,7 +43,7 @@ export default function Home() {
     <>
       {/* 1. Hero with lead form */}
       <section className="relative overflow-hidden bg-brand-950 text-white">
-        <Image src="/images/hero.jpg" alt="" fill priority sizes="100vw" className="object-cover object-right opacity-35" />
+        <Image src={publicImage("/images/pages/home-hero.jpg", "/images/hero.jpg")!} alt="" fill priority sizes="100vw" className="object-cover object-right opacity-35" />
         <div aria-hidden className="absolute inset-0 bg-gradient-to-r from-brand-950 via-brand-950/90 to-brand-900/40" />
         <div className="container-x relative grid gap-12 py-16 lg:grid-cols-[1.15fr_1fr] lg:items-center lg:py-24">
           <div>
@@ -81,7 +82,7 @@ export default function Home() {
             intro="From a single certification batch to an enterprise-wide reskilling program, we design, deliver and support learning end to end."
           />
           <div className="mt-12">
-            <SolutionsTabs items={services} />
+            <SolutionsTabs items={withServiceImages(services)} />
           </div>
         </div>
       </section>
@@ -177,8 +178,8 @@ export default function Home() {
       <section className="py-20">
         <div className="container-x grid gap-12 lg:grid-cols-2 lg:items-center">
           <Image
-            src="/images/classroom.png"
-            alt="An Alchemy Learnsoft trainer leading a live session"
+            src={publicImage("/images/pages/home-live-online.jpg", "/images/classroom.png")!}
+            alt="A trainer delivering a live virtual instructor-led class"
             width={1200}
             height={1200}
             sizes="(min-width: 1024px) 50vw, 100vw"

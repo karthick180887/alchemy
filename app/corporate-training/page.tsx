@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { deliveryModels, industries, services } from "@/lib/site";
 import { EnquiryCta, PageHero, SectionHeading } from "@/components/blocks";
+import { withServiceImages } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "Corporate Training & Learning Services",
@@ -20,6 +21,7 @@ export default function CorporateTrainingPage() {
   return (
     <>
       <PageHero
+        image="/images/pages/page-corporate-training.jpg"
         eyebrow="Corporate training"
         title="Learning programs built around your roles and goals"
         intro="Every enterprise program is customized to job roles, business goals and skill matrices. We also design competency frameworks and learning roadmaps for workforce transformation."
@@ -28,7 +30,7 @@ export default function CorporateTrainingPage() {
 
       <section className="py-20">
         <div className="container-x space-y-20">
-          {services.map((s, i) => (
+          {withServiceImages(services).map((s, i) => (
             <div
               key={s.slug}
               id={s.slug}

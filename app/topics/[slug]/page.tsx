@@ -25,6 +25,7 @@ export default async function TopicPage({ params }: PageProps<"/topics/[slug]">)
   return (
     <>
       <PageHero
+        image={`/images/pages/topic-${topic.slug}.jpg`}
         eyebrow="Training domain"
         title={`${topic.name} training`}
         intro={topic.blurb}

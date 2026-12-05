@@ -35,6 +35,7 @@ export type Course = {
   outcomes: string[];
   modules: CourseModule[];
   exam?: string;
+  image?: string; // banner, e.g. /images/pages/course-x.jpg (defaults to the technology banner)
   delivery: string[];
 };
 
@@ -214,6 +215,7 @@ export const courses: Course[] = [
       },
     ],
     exam: "Microsoft AZ-120: Azure Architect for SAP Workloads",
+    image: "/images/pages/course-az-120.jpg",
     delivery: ["Onsite instructor-led", "Virtual instructor-led", "Blended"],
   },
 ];

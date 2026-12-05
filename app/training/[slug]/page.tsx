@@ -29,6 +29,7 @@ export default async function TechnologyPage({ params }: PageProps<"/training/[s
   return (
     <>
       <PageHero
+        image={`/images/pages/tech-${tech.slug}.jpg`}
         eyebrow="Training & certification"
         title={`${tech.name} training for enterprise teams`}
         intro={tech.blurb}

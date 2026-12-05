@@ -46,37 +46,37 @@ export const services = [
     title: "Technical & Cloud Training",
     // REVIEW: service descriptions are drafts; the live site lists titles only.
     body: "Role-based programs in cloud, networking, cybersecurity, data, AI and DevOps, aligned to OEM certification tracks and backed by hands-on labs.",
-    image: "/images/digital.png",
+    image: "/images/pages/service-technical-cloud-training.jpg",
   },
   {
     slug: "professional-leadership-development",
     title: "Professional & Leadership Development",
     body: "Leadership, management and professional-skills programs that help managers and teams lead change and deliver results.",
-    image: "/images/consulting.png",
+    image: "/images/pages/service-professional-leadership-development.jpg",
   },
   {
     slug: "talent-transformation-deployment",
     title: "Talent Transformation & Deployment",
     body: "Reskilling and onboarding programs that take new hires and existing staff to project-ready, mapped to the roles you need to fill.",
-    image: "/images/classroom.png",
+    image: "/images/pages/service-talent-transformation-deployment.jpg",
   },
   {
     slug: "learning-strategy-consulting",
     title: "Learning Strategy & Consulting",
     body: "Competency frameworks, skill-gap assessments and learning roadmaps designed around your job roles and business goals.",
-    image: "/images/consulting.png",
+    image: "/images/pages/service-learning-strategy-consulting.jpg",
   },
   {
     slug: "digital-learning-solutions",
     title: "Digital Learning Solutions",
     body: "On-demand learning resources, content creation and learning subscriptions that extend instructor-led programs.",
-    image: "/images/digital.png",
+    image: "/images/pages/service-digital-learning-solutions.jpg",
   },
   {
     slug: "global-delivery-support",
     title: "Global Delivery & Support",
     body: "Onsite and virtual delivery across India, the US, EMEA, Japan, Singapore and the UAE, with infrastructure and lab support.",
-    image: "/images/global.png",
+    image: "/images/pages/service-global-delivery-support.jpg",
   },
 ] as const;
 

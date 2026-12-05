@@ -13,6 +13,7 @@ export default function ContactPage() {
   return (
     <>
       <PageHero
+        image="/images/pages/page-contact.jpg"
         eyebrow="Contact us"
         title="Get in touch"
         intro="Whether you're looking for corporate training, certification help, or course details — we are here to assist."

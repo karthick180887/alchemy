@@ -12,6 +12,7 @@ export default function EnquirePage() {
   return (
     <>
       <PageHero
+        image="/images/pages/page-enquire.jpg"
         eyebrow="Enquire now"
         title="Tell us what you need"
         intro="Share a few details about your organization and training needs. Our team will respond with program options, schedules and a tailored proposal."

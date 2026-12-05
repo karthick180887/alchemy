@@ -1,7 +1,9 @@
+import Image from "next/image";
 import Link from "next/link";
 import { EnquiryForm } from "./EnquiryForm";
 import { getTechnology, visibleTechnologies, type Course } from "@/lib/catalog";
 import { faqs } from "@/lib/site";
+import { publicImage } from "@/lib/images";
 
 export function interestOptions() {
   return visibleTechnologies().map((t) => ({ value: t.slug, label: `${t.name} training` }));
@@ -35,16 +37,26 @@ export function PageHero({
   title,
   intro,
   crumbs,
+  image,
   children,
 }: {
   eyebrow?: string;
   title: string;
   intro?: string;
   crumbs?: { href?: string; label: string }[];
+  /** Banner photo (subject on the right); text sits on the darker left side. */
+  image?: string;
   children?: React.ReactNode;
 }) {
+  const src = image ? publicImage(image) : undefined;
   return (
     <section className="relative overflow-hidden bg-brand-900 text-white">
+      {src && (
+        <>
+          <Image src={src} alt="" fill priority sizes="100vw" className="object-cover object-right" />
+          <div aria-hidden className="absolute inset-0 bg-gradient-to-r from-brand-950 via-brand-950/85 to-brand-950/30" />
+        </>
+      )}
       <div
         aria-hidden
         className="absolute inset-0 bg-[radial-gradient(60rem_30rem_at_85%_-10%,rgba(232,154,46,0.22),transparent_60%),radial-gradient(50rem_30rem_at_0%_120%,rgba(71,144,166,0.35),transparent_60%)]"

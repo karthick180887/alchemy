@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { allVisibleCourses, coursesForTechnology, getCourse, getTechnology, getTopic } from "@/lib/catalog";
 import { CourseCard, EnquiryCta, PageHero } from "@/components/blocks";
 import { site } from "@/lib/site";
+import { publicImage } from "@/lib/images";
 
 export function generateStaticParams() {
   return allVisibleCourses().map((c) => ({ slug: c.slug }));
@@ -35,6 +36,7 @@ export default async function CoursePage({ params }: PageProps<"/courses/[slug]"
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <PageHero
+        image={(course.image && publicImage(course.image)) || `/images/pages/tech-${course.technology}.jpg`}
         eyebrow={tech ? `${tech.name} training` : "Course"}
         title={course.title}
         intro={course.summary}

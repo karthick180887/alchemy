@@ -13,6 +13,7 @@ export default function TrainingIndex() {
   return (
     <>
       <PageHero
+        image="/images/pages/page-training.jpg"
         eyebrow="Technologies"
         title="Training across the platforms your business runs on"
         intro="OEM-aligned programs from certified trainers, delivered onsite, virtually or blended."

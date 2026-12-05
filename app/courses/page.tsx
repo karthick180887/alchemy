@@ -13,6 +13,7 @@ export default function CoursesPage() {
   return (
     <>
       <PageHero
+        image="/images/pages/page-courses.jpg"
         eyebrow="Course catalog"
         title="Find the right program for your teams"
         intro="Browse by technology or domain. Every course runs as a private corporate program, customized to your roles and environment."

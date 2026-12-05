@@ -44,6 +44,7 @@ export default function AboutPage() {
   return (
     <>
       <PageHero
+        image="/images/pages/page-about.jpg"
         eyebrow="About Alchemy Learnsoft"
         title="A complete corporate training, consulting & solutions company"
         intro="With a legacy of excellence spanning over two decades, Alchemy Learnsoft is a leading provider of corporate learning and development services."
