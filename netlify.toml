@@ -1,0 +1,12 @@
+# Netlify build settings. Next.js is detected automatically and deployed with
+# Netlify's OpenNext adapter (server routes such as /api/enquiry become functions).
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+  NEXT_TELEMETRY_DISABLED = "1"
+
+# Set ENQUIRY_WEBHOOK_URL in Netlify: Site configuration → Environment variables.
+# Without it, the enquiry form returns an error in production instead of silently dropping leads.
